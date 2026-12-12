@@ -1,5 +1,5 @@
 ; https://github.com/Rongronggg9/chinalist
-; Updated at 2026-12-11 14:21:08 UTC
+; Updated at 2026-12-12 14:13:13 UTC
 0.xn--czrs0t	600	IN	CNAME	.
 *.0.xn--czrs0t	600	IN	CNAME	.
 0.xn--unup4y	600	IN	CNAME	.
@@ -4060,8 +4060,6 @@
 *.17ms.com	600	IN	CNAME	.
 17neo.com	600	IN	CNAME	.
 *.17neo.com	600	IN	CNAME	.
-17oh.com	600	IN	CNAME	.
-*.17oh.com	600	IN	CNAME	.
 17ok.com	600	IN	CNAME	.
 *.17ok.com	600	IN	CNAME	.
 17only.net	600	IN	CNAME	.
@@ -5710,8 +5708,6 @@
 *.25992.com	600	IN	CNAME	.
 25az.com	600	IN	CNAME	.
 *.25az.com	600	IN	CNAME	.
-25dir.com	600	IN	CNAME	.
-*.25dir.com	600	IN	CNAME	.
 25dx.com	600	IN	CNAME	.
 *.25dx.com	600	IN	CNAME	.
 25game.com	600	IN	CNAME	.
@@ -17964,8 +17960,6 @@ adjucai.com	600	IN	CNAME	.
 *.adjucai.com	600	IN	CNAME	.
 adjwl.com	600	IN	CNAME	.
 *.adjwl.com	600	IN	CNAME	.
-adjyc.com	600	IN	CNAME	.
-*.adjyc.com	600	IN	CNAME	.
 adkjpx.com	600	IN	CNAME	.
 *.adkjpx.com	600	IN	CNAME	.
 adkwai.com	600	IN	CNAME	.
@@ -20054,8 +20048,6 @@ aixinmusic.com	600	IN	CNAME	.
 *.aixinmusic.com	600	IN	CNAME	.
 aixinwechat.com	600	IN	CNAME	.
 *.aixinwechat.com	600	IN	CNAME	.
-aixinwu.org	600	IN	CNAME	.
-*.aixinwu.org	600	IN	CNAME	.
 aixiu.net	600	IN	CNAME	.
 *.aixiu.net	600	IN	CNAME	.
 aixiuyingyu.com	600	IN	CNAME	.
@@ -23920,8 +23912,6 @@ atzlinux.com	600	IN	CNAME	.
 *.atzlinux.com	600	IN	CNAME	.
 atzuche.com	600	IN	CNAME	.
 *.atzuche.com	600	IN	CNAME	.
-au-daiwa.shop	600	IN	CNAME	.
-*.au-daiwa.shop	600	IN	CNAME	.
 aube-archi.com	600	IN	CNAME	.
 *.aube-archi.com	600	IN	CNAME	.
 aubemobile.com	600	IN	CNAME	.
@@ -25046,8 +25036,6 @@ b9ad.com	600	IN	CNAME	.
 *.b9ad.com	600	IN	CNAME	.
 b9bdc7d62dfb0e5e.com	600	IN	CNAME	.
 *.b9bdc7d62dfb0e5e.com	600	IN	CNAME	.
-b9noqayb1s.work	600	IN	CNAME	.
-*.b9noqayb1s.work	600	IN	CNAME	.
 ba-hospital.com	600	IN	CNAME	.
 *.ba-hospital.com	600	IN	CNAME	.
 ba1400.com	600	IN	CNAME	.
@@ -28810,8 +28798,6 @@ big-bit.com	600	IN	CNAME	.
 *.big-bit.com	600	IN	CNAME	.
 big-shanghai.com	600	IN	CNAME	.
 *.big-shanghai.com	600	IN	CNAME	.
-bigaaa.net	600	IN	CNAME	.
-*.bigaaa.net	600	IN	CNAME	.
 bigaka.com	600	IN	CNAME	.
 *.bigaka.com	600	IN	CNAME	.
 bigan.net	600	IN	CNAME	.
@@ -30702,6 +30688,8 @@ bjyah.com	600	IN	CNAME	.
 *.bjyah.com	600	IN	CNAME	.
 bjyald.com	600	IN	CNAME	.
 *.bjyald.com	600	IN	CNAME	.
+bjybzjx.com	600	IN	CNAME	.
+*.bjybzjx.com	600	IN	CNAME	.
 bjyc.online	600	IN	CNAME	.
 *.bjyc.online	600	IN	CNAME	.
 bjycwa.com	600	IN	CNAME	.
@@ -31224,6 +31212,8 @@ bluetrum.com	600	IN	CNAME	.
 *.bluetrum.com	600	IN	CNAME	.
 bluewhaleremote.com	600	IN	CNAME	.
 *.bluewhaleremote.com	600	IN	CNAME	.
+blueyeeeee.xyz	600	IN	CNAME	.
+*.blueyeeeee.xyz	600	IN	CNAME	.
 bluezz.net	600	IN	CNAME	.
 *.bluezz.net	600	IN	CNAME	.
 blwire.com	600	IN	CNAME	.
@@ -34496,8 +34486,6 @@ can.tv	600	IN	CNAME	.
 *.can.tv	600	IN	CNAME	.
 cana.space	600	IN	CNAME	.
 *.cana.space	600	IN	CNAME	.
-canaan-creative.com	600	IN	CNAME	.
-*.canaan-creative.com	600	IN	CNAME	.
 canaanmt.com	600	IN	CNAME	.
 *.canaanmt.com	600	IN	CNAME	.
 canalmuseum.net	600	IN	CNAME	.
@@ -35130,8 +35118,6 @@ cbd0512.com	600	IN	CNAME	.
 *.cbd0512.com	600	IN	CNAME	.
 cbd263.com	600	IN	CNAME	.
 *.cbd263.com	600	IN	CNAME	.
-cbdcn.com	600	IN	CNAME	.
-*.cbdcn.com	600	IN	CNAME	.
 cbdio.com	600	IN	CNAME	.
 *.cbdio.com	600	IN	CNAME	.
 cbdstest.download.prss.microsoft.com	600	IN	CNAME	.
@@ -41114,8 +41100,6 @@ chinava.net	600	IN	CNAME	.
 *.chinava.net	600	IN	CNAME	.
 chinavalin.com	600	IN	CNAME	.
 *.chinavalin.com	600	IN	CNAME	.
-chinavas.com	600	IN	CNAME	.
-*.chinavas.com	600	IN	CNAME	.
 chinavcpe.com	600	IN	CNAME	.
 *.chinavcpe.com	600	IN	CNAME	.
 chinavfx.net	600	IN	CNAME	.
@@ -43146,8 +43130,6 @@ clewm.net	600	IN	CNAME	.
 *.clewm.net	600	IN	CNAME	.
 clfcgc.com	600	IN	CNAME	.
 *.clfcgc.com	600	IN	CNAME	.
-clfdked.icu	600	IN	CNAME	.
-*.clfdked.icu	600	IN	CNAME	.
 clfile.com	600	IN	CNAME	.
 *.clfile.com	600	IN	CNAME	.
 clfzsn.com	600	IN	CNAME	.
@@ -45598,8 +45580,6 @@ cnszxw.com	600	IN	CNAME	.
 *.cnszxw.com	600	IN	CNAME	.
 cnszyzz.com	600	IN	CNAME	.
 *.cnszyzz.com	600	IN	CNAME	.
-cntagore.com	600	IN	CNAME	.
-*.cntagore.com	600	IN	CNAME	.
 cntaiping.com	600	IN	CNAME	.
 *.cntaiping.com	600	IN	CNAME	.
 cntally.com	600	IN	CNAME	.
@@ -56888,8 +56868,6 @@ douyadaili.com	600	IN	CNAME	.
 *.douyadaili.com	600	IN	CNAME	.
 douyin.com	600	IN	CNAME	.
 *.douyin.com	600	IN	CNAME	.
-douyin766.com	600	IN	CNAME	.
-*.douyin766.com	600	IN	CNAME	.
 douyinact.com	600	IN	CNAME	.
 *.douyinact.com	600	IN	CNAME	.
 douyinact.net	600	IN	CNAME	.
@@ -63718,8 +63696,6 @@ fanjianhome.com	600	IN	CNAME	.
 *.fanjianhome.com	600	IN	CNAME	.
 fanjinyan.com	600	IN	CNAME	.
 *.fanjinyan.com	600	IN	CNAME	.
-fanjunyang.zone	600	IN	CNAME	.
-*.fanjunyang.zone	600	IN	CNAME	.
 fankebang.com	600	IN	CNAME	.
 *.fankebang.com	600	IN	CNAME	.
 fankhome.com	600	IN	CNAME	.
@@ -68864,8 +68840,6 @@ gaiamount.com	600	IN	CNAME	.
 *.gaiamount.com	600	IN	CNAME	.
 gaiaworkforce.com	600	IN	CNAME	.
 *.gaiaworkforce.com	600	IN	CNAME	.
-gaibang365.com	600	IN	CNAME	.
-*.gaibang365.com	600	IN	CNAME	.
 gaibar.com	600	IN	CNAME	.
 *.gaibar.com	600	IN	CNAME	.
 gaibieshu.net	600	IN	CNAME	.
@@ -81070,8 +81044,6 @@ haha360.com	600	IN	CNAME	.
 *.haha360.com	600	IN	CNAME	.
 haha365.com	600	IN	CNAME	.
 *.haha365.com	600	IN	CNAME	.
-haha9911.com	600	IN	CNAME	.
-*.haha9911.com	600	IN	CNAME	.
 hahack.com	600	IN	CNAME	.
 *.hahack.com	600	IN	CNAME	.
 hahaertong.com	600	IN	CNAME	.
@@ -81748,8 +81720,6 @@ handone.com	600	IN	CNAME	.
 *.handone.com	600	IN	CNAME	.
 handongkj.com	600	IN	CNAME	.
 *.handongkj.com	600	IN	CNAME	.
-handongruanjian.com	600	IN	CNAME	.
-*.handongruanjian.com	600	IN	CNAME	.
 handpk.com	600	IN	CNAME	.
 *.handpk.com	600	IN	CNAME	.
 handsfree.work	600	IN	CNAME	.
@@ -83464,8 +83434,6 @@ hbomick.com	600	IN	CNAME	.
 *.hbomick.com	600	IN	CNAME	.
 hbooker.com	600	IN	CNAME	.
 *.hbooker.com	600	IN	CNAME	.
-hboxs.com	600	IN	CNAME	.
-*.hboxs.com	600	IN	CNAME	.
 hbpangu.net	600	IN	CNAME	.
 *.hbpangu.net	600	IN	CNAME	.
 hbpch.com	600	IN	CNAME	.
@@ -83516,8 +83484,6 @@ hbrdt.com	600	IN	CNAME	.
 *.hbrdt.com	600	IN	CNAME	.
 hbrebond.com	600	IN	CNAME	.
 *.hbrebond.com	600	IN	CNAME	.
-hbrfxh.com	600	IN	CNAME	.
-*.hbrfxh.com	600	IN	CNAME	.
 hbriso.com	600	IN	CNAME	.
 *.hbriso.com	600	IN	CNAME	.
 hbrmhospital.com	600	IN	CNAME	.
@@ -90338,8 +90304,6 @@ huajiantong.com	600	IN	CNAME	.
 *.huajiantong.com	600	IN	CNAME	.
 huajiao.com	600	IN	CNAME	.
 *.huajiao.com	600	IN	CNAME	.
-huajiaow.com	600	IN	CNAME	.
-*.huajiaow.com	600	IN	CNAME	.
 huajiaowu.com	600	IN	CNAME	.
 *.huajiaowu.com	600	IN	CNAME	.
 huajicnc.com	600	IN	CNAME	.
@@ -96498,8 +96462,6 @@ ijuzhong.com	600	IN	CNAME	.
 *.ijuzhong.com	600	IN	CNAME	.
 ijzhang.com	600	IN	CNAME	.
 *.ijzhang.com	600	IN	CNAME	.
-ik123.com	600	IN	CNAME	.
-*.ik123.com	600	IN	CNAME	.
 ik3cloud.com	600	IN	CNAME	.
 *.ik3cloud.com	600	IN	CNAME	.
 ikafan.com	600	IN	CNAME	.
@@ -98124,8 +98086,6 @@ iotyes.com	600	IN	CNAME	.
 *.iotyes.com	600	IN	CNAME	.
 iouluo.com	600	IN	CNAME	.
 *.iouluo.com	600	IN	CNAME	.
-ioxunyun.com	600	IN	CNAME	.
-*.ioxunyun.com	600	IN	CNAME	.
 ip-guard.net	600	IN	CNAME	.
 *.ip-guard.net	600	IN	CNAME	.
 ip-soc.com	600	IN	CNAME	.
@@ -98344,8 +98304,6 @@ ippsport.com	600	IN	CNAME	.
 *.ippsport.com	600	IN	CNAME	.
 ippzone.com	600	IN	CNAME	.
 *.ippzone.com	600	IN	CNAME	.
-ipr007.com	600	IN	CNAME	.
-*.ipr007.com	600	IN	CNAME	.
 ipr114.net	600	IN	CNAME	.
 *.ipr114.net	600	IN	CNAME	.
 ipr123.com	600	IN	CNAME	.
@@ -100382,8 +100340,6 @@ jccchina.com	600	IN	CNAME	.
 *.jccchina.com	600	IN	CNAME	.
 jccinema.com	600	IN	CNAME	.
 *.jccinema.com	600	IN	CNAME	.
-jccjtwl.com	600	IN	CNAME	.
-*.jccjtwl.com	600	IN	CNAME	.
 jccpay.com	600	IN	CNAME	.
 *.jccpay.com	600	IN	CNAME	.
 jccsoc.com	600	IN	CNAME	.
@@ -101160,8 +101116,6 @@ jfapp.net	600	IN	CNAME	.
 *.jfapp.net	600	IN	CNAME	.
 jfbcb.com	600	IN	CNAME	.
 *.jfbcb.com	600	IN	CNAME	.
-jfbuilding.com	600	IN	CNAME	.
-*.jfbuilding.com	600	IN	CNAME	.
 jfchinese.com	600	IN	CNAME	.
 *.jfchinese.com	600	IN	CNAME	.
 jfcjt.com	600	IN	CNAME	.
@@ -106458,8 +106412,6 @@ jsjeda.com	600	IN	CNAME	.
 *.jsjeda.com	600	IN	CNAME	.
 jsjform.com	600	IN	CNAME	.
 *.jsjform.com	600	IN	CNAME	.
-jsjfz.com	600	IN	CNAME	.
-*.jsjfz.com	600	IN	CNAME	.
 jsjgbxg.com	600	IN	CNAME	.
 *.jsjgbxg.com	600	IN	CNAME	.
 jsjgtz.com	600	IN	CNAME	.
@@ -111330,8 +111282,6 @@ kjyicdn.com	600	IN	CNAME	.
 *.kjyicdn.com	600	IN	CNAME	.
 kjykcdn.com	600	IN	CNAME	.
 *.kjykcdn.com	600	IN	CNAME	.
-kjyun123.com	600	IN	CNAME	.
-*.kjyun123.com	600	IN	CNAME	.
 kjzhan.com	600	IN	CNAME	.
 *.kjzhan.com	600	IN	CNAME	.
 kjzj.com	600	IN	CNAME	.
@@ -113768,8 +113718,6 @@ lainzy.net	600	IN	CNAME	.
 *.lainzy.net	600	IN	CNAME	.
 laiqi.net	600	IN	CNAME	.
 *.laiqi.net	600	IN	CNAME	.
-laiqm.com	600	IN	CNAME	.
-*.laiqm.com	600	IN	CNAME	.
 laiqukankan.com	600	IN	CNAME	.
 *.laiqukankan.com	600	IN	CNAME	.
 laird-tek.com	600	IN	CNAME	.
@@ -114424,8 +114372,6 @@ laomaotao.org	600	IN	CNAME	.
 *.laomaotao.org	600	IN	CNAME	.
 laomaotaopan.com	600	IN	CNAME	.
 *.laomaotaopan.com	600	IN	CNAME	.
-laomatou.com	600	IN	CNAME	.
-*.laomatou.com	600	IN	CNAME	.
 laomo.me	600	IN	CNAME	.
 *.laomo.me	600	IN	CNAME	.
 laomoe.com	600	IN	CNAME	.
@@ -118118,8 +118064,6 @@ liunianbanxia.com	600	IN	CNAME	.
 *.liunianbanxia.com	600	IN	CNAME	.
 liunn.com	600	IN	CNAME	.
 *.liunn.com	600	IN	CNAME	.
-liurq.com	600	IN	CNAME	.
-*.liurq.com	600	IN	CNAME	.
 liushen.fun	600	IN	CNAME	.
 *.liushen.fun	600	IN	CNAME	.
 liushidong.com	600	IN	CNAME	.
@@ -119026,8 +118970,6 @@ logodashi.com	600	IN	CNAME	.
 *.logodashi.com	600	IN	CNAME	.
 logohhh.com	600	IN	CNAME	.
 *.logohhh.com	600	IN	CNAME	.
-logoly.pro	600	IN	CNAME	.
-*.logoly.pro	600	IN	CNAME	.
 logoqq.com	600	IN	CNAME	.
 *.logoqq.com	600	IN	CNAME	.
 logory.com	600	IN	CNAME	.
@@ -123182,8 +123124,6 @@ mashangxue123.com	600	IN	CNAME	.
 *.mashangxue123.com	600	IN	CNAME	.
 mashiro.me	600	IN	CNAME	.
 *.mashiro.me	600	IN	CNAME	.
-mashrabiya-screen.com	600	IN	CNAME	.
-*.mashrabiya-screen.com	600	IN	CNAME	.
 masikkk.com	600	IN	CNAME	.
 *.masikkk.com	600	IN	CNAME	.
 masjfc.com	600	IN	CNAME	.
@@ -125532,8 +125472,6 @@ microdreams.com	600	IN	CNAME	.
 *.microdreams.com	600	IN	CNAME	.
 microfotos.com	600	IN	CNAME	.
 *.microfotos.com	600	IN	CNAME	.
-microfountain.com	600	IN	CNAME	.
-*.microfountain.com	600	IN	CNAME	.
 micronetpay.com	600	IN	CNAME	.
 *.micronetpay.com	600	IN	CNAME	.
 microrui.net	600	IN	CNAME	.
@@ -125988,8 +125926,6 @@ minei.com	600	IN	CNAME	.
 *.minei.com	600	IN	CNAME	.
 minekuai.com	600	IN	CNAME	.
 *.minekuai.com	600	IN	CNAME	.
-mineplugin.org	600	IN	CNAME	.
-*.mineplugin.org	600	IN	CNAME	.
 minerhome.com	600	IN	CNAME	.
 *.minerhome.com	600	IN	CNAME	.
 mineru.net	600	IN	CNAME	.
@@ -130754,8 +130690,6 @@ ncwsxx.com	600	IN	CNAME	.
 *.ncwsxx.com	600	IN	CNAME	.
 ncxhrc.com	600	IN	CNAME	.
 *.ncxhrc.com	600	IN	CNAME	.
-ncxinshou.com	600	IN	CNAME	.
-*.ncxinshou.com	600	IN	CNAME	.
 ncxuw.com	600	IN	CNAME	.
 *.ncxuw.com	600	IN	CNAME	.
 ncyscb.com	600	IN	CNAME	.
@@ -133344,8 +133278,6 @@ nmrdata.com	600	IN	CNAME	.
 *.nmrdata.com	600	IN	CNAME	.
 nmslwsnd.com	600	IN	CNAME	.
 *.nmslwsnd.com	600	IN	CNAME	.
-nmt2.com	600	IN	CNAME	.
-*.nmt2.com	600	IN	CNAME	.
 nmufh.com	600	IN	CNAME	.
 *.nmufh.com	600	IN	CNAME	.
 nmvps.com	600	IN	CNAME	.
@@ -137702,8 +137634,6 @@ pan-ics.com	600	IN	CNAME	.
 *.pan-ics.com	600	IN	CNAME	.
 pan-key.com	600	IN	CNAME	.
 *.pan-key.com	600	IN	CNAME	.
-pan131.com	600	IN	CNAME	.
-*.pan131.com	600	IN	CNAME	.
 pan8.net	600	IN	CNAME	.
 *.pan8.net	600	IN	CNAME	.
 panabit.com	600	IN	CNAME	.
@@ -147792,8 +147722,6 @@ recordpharm.com	600	IN	CNAME	.
 *.recordpharm.com	600	IN	CNAME	.
 recovery-soft.com	600	IN	CNAME	.
 *.recovery-soft.com	600	IN	CNAME	.
-recovery-transfer.com	600	IN	CNAME	.
-*.recovery-transfer.com	600	IN	CNAME	.
 recoye.com	600	IN	CNAME	.
 *.recoye.com	600	IN	CNAME	.
 recuvachina.com	600	IN	CNAME	.
@@ -156898,8 +156826,6 @@ shjyyx.com	600	IN	CNAME	.
 *.shjyyx.com	600	IN	CNAME	.
 shjzfs.com	600	IN	CNAME	.
 *.shjzfs.com	600	IN	CNAME	.
-shjzfutures.com	600	IN	CNAME	.
-*.shjzfutures.com	600	IN	CNAME	.
 shjzzjf.net	600	IN	CNAME	.
 *.shjzzjf.net	600	IN	CNAME	.
 shkaihang.com	600	IN	CNAME	.
@@ -159504,8 +159430,6 @@ sipai.com	600	IN	CNAME	.
 *.sipai.com	600	IN	CNAME	.
 sipaphoto.com	600	IN	CNAME	.
 *.sipaphoto.com	600	IN	CNAME	.
-sipatsaw.com	600	IN	CNAME	.
-*.sipatsaw.com	600	IN	CNAME	.
 sipcdc.com	600	IN	CNAME	.
 *.sipcdc.com	600	IN	CNAME	.
 sipco.com	600	IN	CNAME	.
@@ -164274,8 +164198,6 @@ suorang.com	600	IN	CNAME	.
 *.suorang.com	600	IN	CNAME	.
 suosihulian.com	600	IN	CNAME	.
 *.suosihulian.com	600	IN	CNAME	.
-suotn.com	600	IN	CNAME	.
-*.suotn.com	600	IN	CNAME	.
 suoxin5.com	600	IN	CNAME	.
 *.suoxin5.com	600	IN	CNAME	.
 suoyiren.com	600	IN	CNAME	.
@@ -164884,8 +164806,6 @@ swords.center	600	IN	CNAME	.
 *.swords.center	600	IN	CNAME	.
 swordtt.com	600	IN	CNAME	.
 *.swordtt.com	600	IN	CNAME	.
-swpubar.com	600	IN	CNAME	.
-*.swpubar.com	600	IN	CNAME	.
 swq242xc54.com	600	IN	CNAME	.
 *.swq242xc54.com	600	IN	CNAME	.
 swrjzxw.com	600	IN	CNAME	.
@@ -167110,8 +167030,6 @@ szstartec.com	600	IN	CNAME	.
 *.szstartec.com	600	IN	CNAME	.
 szsti.org	600	IN	CNAME	.
 *.szsti.org	600	IN	CNAME	.
-szstndzsw.com	600	IN	CNAME	.
-*.szstndzsw.com	600	IN	CNAME	.
 szstyle.cc	600	IN	CNAME	.
 *.szstyle.cc	600	IN	CNAME	.
 szsuanli.com	600	IN	CNAME	.
@@ -167154,6 +167072,8 @@ sztanzo.com	600	IN	CNAME	.
 *.sztanzo.com	600	IN	CNAME	.
 sztara.com	600	IN	CNAME	.
 *.sztara.com	600	IN	CNAME	.
+sztbkj.com	600	IN	CNAME	.
+*.sztbkj.com	600	IN	CNAME	.
 sztc.com	600	IN	CNAME	.
 *.sztc.com	600	IN	CNAME	.
 sztd123.com	600	IN	CNAME	.
@@ -172834,8 +172754,6 @@ togogo.net	600	IN	CNAME	.
 *.togogo.net	600	IN	CNAME	.
 togoo.com	600	IN	CNAME	.
 *.togoo.com	600	IN	CNAME	.
-tohfox.com	600	IN	CNAME	.
-*.tohfox.com	600	IN	CNAME	.
 tohosting.com	600	IN	CNAME	.
 *.tohosting.com	600	IN	CNAME	.
 tohosting.net	600	IN	CNAME	.
@@ -177588,8 +177506,6 @@ upyun.com	600	IN	CNAME	.
 *.upyun.com	600	IN	CNAME	.
 upzxt.com	600	IN	CNAME	.
 *.upzxt.com	600	IN	CNAME	.
-upzxt.net	600	IN	CNAME	.
-*.upzxt.net	600	IN	CNAME	.
 uq-express.com	600	IN	CNAME	.
 *.uq-express.com	600	IN	CNAME	.
 uqbike.com	600	IN	CNAME	.
@@ -178270,8 +178186,6 @@ v84tz11w7.com	600	IN	CNAME	.
 *.v84tz11w7.com	600	IN	CNAME	.
 v8gb.com	600	IN	CNAME	.
 *.v8gb.com	600	IN	CNAME	.
-v977.com	600	IN	CNAME	.
-*.v977.com	600	IN	CNAME	.
 v9b5n91.com	600	IN	CNAME	.
 *.v9b5n91.com	600	IN	CNAME	.
 va-etong.com	600	IN	CNAME	.
@@ -181962,8 +181876,6 @@ wdgf.com	600	IN	CNAME	.
 *.wdgf.com	600	IN	CNAME	.
 wdghy.com	600	IN	CNAME	.
 *.wdghy.com	600	IN	CNAME	.
-wdiyi.com	600	IN	CNAME	.
-*.wdiyi.com	600	IN	CNAME	.
 wdj21.com	600	IN	CNAME	.
 *.wdj21.com	600	IN	CNAME	.
 wdjimg.com	600	IN	CNAME	.
@@ -184500,8 +184412,6 @@ whpx.net	600	IN	CNAME	.
 *.whpx.net	600	IN	CNAME	.
 whqcbj.com	600	IN	CNAME	.
 *.whqcbj.com	600	IN	CNAME	.
-whqcpx.com	600	IN	CNAME	.
-*.whqcpx.com	600	IN	CNAME	.
 whqcst.com	600	IN	CNAME	.
 *.whqcst.com	600	IN	CNAME	.
 whqianxing.com	600	IN	CNAME	.
@@ -186406,8 +186316,6 @@ workbuddy.host	600	IN	CNAME	.
 *.workbuddy.host	600	IN	CNAME	.
 workbuddy.link	600	IN	CNAME	.
 *.workbuddy.link	600	IN	CNAME	.
-workchat.com	600	IN	CNAME	.
-*.workchat.com	600	IN	CNAME	.
 workec.com	600	IN	CNAME	.
 *.workec.com	600	IN	CNAME	.
 workehr.com	600	IN	CNAME	.
@@ -196932,8 +196840,6 @@ xzgxwq.com	600	IN	CNAME	.
 *.xzgxwq.com	600	IN	CNAME	.
 xzhclub.com	600	IN	CNAME	.
 *.xzhclub.com	600	IN	CNAME	.
-xzhh966888.com	600	IN	CNAME	.
-*.xzhh966888.com	600	IN	CNAME	.
 xzhhbfesco.com	600	IN	CNAME	.
 *.xzhhbfesco.com	600	IN	CNAME	.
 xzhichang.com	600	IN	CNAME	.
@@ -200444,8 +200350,6 @@ yingzhantong.com	600	IN	CNAME	.
 *.yingzhantong.com	600	IN	CNAME	.
 yingzhongshare.com	600	IN	CNAME	.
 *.yingzhongshare.com	600	IN	CNAME	.
-yingzicms.com	600	IN	CNAME	.
-*.yingzicms.com	600	IN	CNAME	.
 yingzt.com	600	IN	CNAME	.
 *.yingzt.com	600	IN	CNAME	.
 yinhai.com	600	IN	CNAME	.
@@ -204008,8 +203912,6 @@ yu163.com	600	IN	CNAME	.
 *.yu163.com	600	IN	CNAME	.
 yu4l.com	600	IN	CNAME	.
 *.yu4l.com	600	IN	CNAME	.
-yu7l.com	600	IN	CNAME	.
-*.yu7l.com	600	IN	CNAME	.
 yu7s.com	600	IN	CNAME	.
 *.yu7s.com	600	IN	CNAME	.
 yuaigongwu.com	600	IN	CNAME	.
@@ -204478,8 +204380,6 @@ yuetuvip.com	600	IN	CNAME	.
 *.yuetuvip.com	600	IN	CNAME	.
 yuetuvip.net	600	IN	CNAME	.
 *.yuetuvip.net	600	IN	CNAME	.
-yuewanggd.com	600	IN	CNAME	.
-*.yuewanggd.com	600	IN	CNAME	.
 yuewei007.com	600	IN	CNAME	.
 *.yuewei007.com	600	IN	CNAME	.
 yueweimusic.com	600	IN	CNAME	.
@@ -209378,8 +209278,6 @@ zhengxiaoling.com	600	IN	CNAME	.
 *.zhengxiaoling.com	600	IN	CNAME	.
 zhengxinbao.com	600	IN	CNAME	.
 *.zhengxinbao.com	600	IN	CNAME	.
-zhengxing021.com	600	IN	CNAME	.
-*.zhengxing021.com	600	IN	CNAME	.
 zhengxingzhijia.com	600	IN	CNAME	.
 *.zhengxingzhijia.com	600	IN	CNAME	.
 zhengyang-tek.com	600	IN	CNAME	.
